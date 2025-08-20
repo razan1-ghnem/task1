@@ -1,0 +1,8 @@
+name = input("enter your name: ")
+notes = input("write your notes: ")
+file = open("notes.txt", "w")   
+file.write("name: " + name + "\n")
+file.write("notes: " + notes + "\n")
+file = open("notes.txt", "r")  
+content = file.read()
+print(content)
